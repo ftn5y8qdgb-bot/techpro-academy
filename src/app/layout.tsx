@@ -4,8 +4,8 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "TechPro Academy",
-  description: "Moderne Lernplattform fuer berufliche Weiterbildung"
+  title: "Arivon",
+  description: "IT- und KI-Agentur für moderne digitale Lösungen"
 };
 
 export default function RootLayout({
